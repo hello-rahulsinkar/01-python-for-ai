@@ -18,3 +18,4 @@ dog3 = Dog(name="Charlie", breed="Poodle")
 # access the instance attributes
 print(dog1.name)
 print(dog2.breed)
+print(dog3.breed)
